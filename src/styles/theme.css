@@ -1,0 +1,79 @@
+/* ============================================
+   PAPER THEME
+   ============================================ */
+[data-theme="paper"] {
+  color-scheme: light;
+  --color-bg-primary: #f3eee2;
+  --color-bg-secondary: #ebe4d4;
+  --color-bg-tertiary: #e4dcc9;
+  --color-bg-elevated: #fbf8f0;
+  --color-bg-inverse: #17140f;
+  --color-text-primary: #17140f;
+  --color-text-secondary: #4d463a;
+  --color-text-tertiary: #6d6556;
+  --color-text-inverse: #fbf8f0;
+  --color-border-primary: #d3c9b2;
+  --color-border-secondary: #e0d8c5;
+  --color-primary: #c2361a;
+  --color-primary-solid: #c2361a;
+  --color-primary-hover: #a92d14;
+  --color-primary-active: #8f250f;
+  --color-primary-light: rgba(194, 54, 26, 0.12);
+  --color-secondary: #16706a;
+  --color-secondary-solid: #16706a;
+  --color-secondary-light: rgba(22, 112, 106, 0.12);
+  --color-accent: #8a5a00;
+  --color-accent-solid: #8a5a00;
+  --color-accent-light: rgba(138, 90, 0, 0.12);
+  --color-success: #1f7a45;
+  --color-danger: #b3261e;
+  --color-warning: #8a5a00;
+  --gradient-primary: linear-gradient(135deg, #c2361a 0%, #e0742a 100%);
+  --gradient-hero: linear-gradient(135deg, #17140f 0%, #c2361a 100%);
+  --glass-bg: rgba(251, 248, 240, 0.65);
+  --glass-border: rgba(23, 20, 15, 0.1);
+  --glass-border-strong: rgba(255, 255, 255, 0.8);
+  --glass-outline: rgba(23, 20, 15, 0.18);
+  --glass-highlight: rgba(255, 255, 255, 0.9);
+}
+
+/* ============================================
+   INK THEME
+   ============================================ */
+[data-theme="ink"] {
+  color-scheme: dark;
+  --color-bg-primary: #100e0b;
+  --color-bg-secondary: #17140f;
+  --color-bg-tertiary: #201c15;
+  --color-bg-elevated: #26211a;
+  --color-bg-inverse: #f3eee2;
+  --color-text-primary: #f3eee2;
+  --color-text-secondary: #c4bba8;
+  --color-text-tertiary: #9d9482;
+  --color-text-inverse: #100e0b;
+  --color-border-primary: #383127;
+  --color-border-secondary: #2a251d;
+  --color-primary: #ff6b47;
+  --color-primary-solid: #d9421f;
+  --color-primary-hover: #e94f2b;
+  --color-primary-active: #bf3818;
+  --color-primary-light: rgba(255, 107, 71, 0.16);
+  --color-secondary: #5fd0c6;
+  --color-secondary-solid: #2a8f87;
+  --color-secondary-light: rgba(95, 208, 198, 0.15);
+  --color-accent: #e8b931;
+  --color-accent-solid: #b98f14;
+  --color-accent-light: rgba(232, 185, 49, 0.15);
+  --gradient-primary: linear-gradient(135deg, #ff5a36 0%, #e8b931 100%);
+  --gradient-hero: linear-gradient(135deg, #f3eee2 0%, #ff6b47 100%);
+  --glass-bg: rgba(38, 33, 26, 0.6);
+  --glass-border: rgba(243, 238, 226, 0.09);
+  --glass-border-strong: rgba(243, 238, 226, 0.14);
+  --glass-outline: rgba(243, 238, 226, 0.16);
+  --glass-highlight: rgba(243, 238, 226, 0.1);
+}
+
+:root {
+  --font-display: "Fraunces Variable", Georgia, serif;
+  --font-read: "Newsreader Variable", Georgia, serif;
+}
